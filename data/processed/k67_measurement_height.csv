@@ -1,0 +1,21 @@
+Site_ID,Variable,Start_Date,Height,Instrument_Model,Instrument_Model2,Comment,BASE_Version
+BR-Sa1,CO2_1_1_1,,62.24,GA-Other,,2002 - CO2/H2O profile system,6-5
+BR-Sa1,CO2_1_2_2,,53.05,GA-Other,,2002 - CO2/H2O profile system,6-5
+BR-Sa1,FC,,57.6,GA-Other,SA-Campbell CSAT-3,2002 - Eddy system,6-5
+BR-Sa1,H,,57.6,SA-Campbell CSAT-3,,2001,6-5
+BR-Sa1,H2O_1_2_1,,57.6,GA-Other,,2002 - Eddy system,6-5
+BR-Sa1,LE,,57.6,GA-Other,SA-Campbell CSAT-3,2002 - Eddy system,6-5
+BR-Sa1,NEE_PI,,57.9,GA-Other,SA-Campbell CSAT-3,2002 - Eddy + CO2/H2O profile systems,6-5
+BR-Sa1,NETRAD,2008.0,66.8,RAD-Net radiometer,,NR-LITE2 Campbell Sci.,6-5
+BR-Sa1,NETRAD,,63.6,RAD-Net radiometer,,2001 - Q-7.1 Delta-T,6-5
+BR-Sa1,PA,,1.0,PRES-Other,,2001 - MKS BARATRON 122BA-00100BB,6-5
+BR-Sa1,PPFD_IN,2015.0,66.8,RAD-PAR Quantum,,LI190SB-L,6-5
+BR-Sa1,PPFD_IN,,63.6,RAD-PAR Quantum,,2001 - LI-190SA,6-5
+BR-Sa1,RECO_PI,,57.6,GA-Other,SA-Campbell CSAT-3,2002,6-5
+BR-Sa1,RH_1_2_3,2015.0,57.6,RH-DewP,,Campbell Sci HC2-S3-L,6-5
+BR-Sa1,RH_1_2_3,,57.6,RH-DewP,,2001 - Chilled mirror,6-5
+BR-Sa1,SC,,62.24,GA-Other,,2002 - CO2/H2O profile system: measured at 62; 53; 39; 28; 18; 10; 3 and 0.6 m,6-5
+BR-Sa1,USTAR,,57.6,SA-Campbell CSAT-3,,2001 - Eddy system,6-5
+BR-Sa1,VPD_PI_1_2_1,,57.6,GA-Other,,2001 - Eddy system,6-5
+BR-Sa1,WD_1_2_1,,57.6,SA-Campbell CSAT-3,,2001,6-5
+BR-Sa1,WS_1_2_1,,57.6,SA-Campbell CSAT-3,,2001 - Eddy system,6-5
