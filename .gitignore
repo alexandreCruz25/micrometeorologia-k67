@@ -1,0 +1,15 @@
+# Dados brutos pesados (acima do limite do GitHub)
+data/raw/
+
+# Arquivos temporários e cache do Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+env/
+
+# Arquivos temporários de planilhas e sistema
+.~lock.*
+*.tmp
+.DS_Store
+Thumbs.db
