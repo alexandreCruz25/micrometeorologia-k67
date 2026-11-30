@@ -35,25 +35,26 @@ COLS_TA = [
 ]
 COLS_SELECTED = ["TIMESTAMP_START", "TIMESTAMP_END"] + COLS_FLUX + COLS_AUX + COLS_WS + COLS_TA
 
-# Alturas dos sensores (m) — centralizado para fácil ajuste se necessário
+# Alturas dos sensores de vento (m) — Fonte: Tóta et al. (2008), Tabela 1
 WS_HEIGHTS = {
-    "WS_1_1_1": 62.24,  # Anemômetro de copo (topo)
-    "WS_1_2_1": 57.60,  # Anemômetro sônico CSAT-3 (confirmado no Measurement Height)
-    "WS_1_3_1": 53.05,  # Anemômetro de copo
-    "WS_1_4_1": 39.00,  # Anemômetro de copo (topo do dossel)
-    "WS_1_5_1": 28.00,  # Anemômetro de copo (interior do dossel)
+    "WS_1_1_1": 64.1,   # Anemômetro de copo (topo)
+    "WS_1_2_1": 57.8,   # Anemômetro sônico 3D CSAT-3 (57,6 m no AmeriFlux MH)
+    "WS_1_3_1": 52.0,   # Anemômetro de copo
+    "WS_1_4_1": 38.2,   # Anemômetro de copo (topo do dossel)
+    "WS_1_5_1": 30.7,   # Anemômetro de copo (interior do dossel)
 }
 
+# Alturas dos sensores de temperatura do ar (m) — Fonte: Tóta et al. (2008), Tabela 1
 TA_HEIGHTS = {
-    "TA_1_1_1": 62.24,  # Sensor superior (calibração suspeita - Ex. 5)
-    "TA_1_2_3": 57.60,  # Nível do sônico (pareado com RH_1_2_3)
-    "TA_1_2_2": 53.05,
-    "TA_1_3_1": 39.00,
-    "TA_1_4_1": 28.00,
-    "TA_1_5_1": 18.00,
-    "TA_1_6_1": 10.00,
-    "TA_1_7_1": 3.00,
-    "TA_1_8_1": 0.60,
+    "TA_1_1_1": 61.9,   # Termopar aspirado (calibração suspeita - Ex. 5)
+    "TA_1_2_3": 57.6,   # Nível do sônico (pareado com RH_1_2_3 no AmeriFlux MH)
+    "TA_1_2_2": 49.8,   # Termopar aspirado
+    "TA_1_3_1": 39.1,   # Termopar aspirado
+    "TA_1_4_1": 28.4,   # Termopar aspirado
+    "TA_1_5_1": 18.3,   # Termopar aspirado
+    "TA_1_6_1": 10.1,   # Termopar aspirado
+    "TA_1_7_1": 2.8,    # Termopar aspirado
+    "TA_1_8_1": 0.6,    # Termopar aspirado
 }
 
 # Constantes físicas (SI)
@@ -72,18 +73,18 @@ LABELS_PT = {
     "PA_Pa": "Pressão atmosférica (PA) [Pa]",
     "NETRAD": "Saldo de radiação (Rn) [W m⁻²]",
     "PPFD_IN": "Radiação fotossinteticamente ativa (PPFD) [µmol m⁻² s⁻¹]",
-    "WS_1_1_1": "Vento a 62,2 m (Copo) [m s⁻¹]",
-    "WS_1_2_1": "Vento a 57,6 m (Sônico CSAT-3) [m s⁻¹]",
-    "WS_1_3_1": "Vento a 53,1 m (Copo) [m s⁻¹]",
-    "WS_1_4_1": "Vento a 39,0 m (Copo) [m s⁻¹]",
-    "WS_1_5_1": "Vento a 28,0 m (Copo) [m s⁻¹]",
-    "TA_1_1_1": "Temperatura do ar a 62,2 m [°C]",
+    "WS_1_1_1": "Vento a 64,1 m (Copo) [m s⁻¹]",
+    "WS_1_2_1": "Vento a 57,8 m (Sônico CSAT-3) [m s⁻¹]",
+    "WS_1_3_1": "Vento a 52,0 m (Copo) [m s⁻¹]",
+    "WS_1_4_1": "Vento a 38,2 m (Copo) [m s⁻¹]",
+    "WS_1_5_1": "Vento a 30,7 m (Copo) [m s⁻¹]",
+    "TA_1_1_1": "Temperatura do ar a 61,9 m [°C]",
     "TA_1_2_3": "Temperatura do ar a 57,6 m [°C]",
-    "TA_1_2_2": "Temperatura do ar a 53,1 m [°C]",
-    "TA_1_3_1": "Temperatura do ar a 39,0 m [°C]",
-    "TA_1_4_1": "Temperatura do ar a 28,0 m [°C]",
-    "TA_1_5_1": "Temperatura do ar a 18,0 m [°C]",
-    "TA_1_6_1": "Temperatura do ar a 10,0 m [°C]",
-    "TA_1_7_1": "Temperatura do ar a 3,0 m [°C]",
+    "TA_1_2_2": "Temperatura do ar a 49,8 m [°C]",
+    "TA_1_3_1": "Temperatura do ar a 39,1 m [°C]",
+    "TA_1_4_1": "Temperatura do ar a 28,4 m [°C]",
+    "TA_1_5_1": "Temperatura do ar a 18,3 m [°C]",
+    "TA_1_6_1": "Temperatura do ar a 10,1 m [°C]",
+    "TA_1_7_1": "Temperatura do ar a 2,8 m [°C]",
     "TA_1_8_1": "Temperatura do ar a 0,6 m [°C]",
 }
