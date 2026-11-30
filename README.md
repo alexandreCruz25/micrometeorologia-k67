@@ -8,7 +8,8 @@ Investigar fluxos turbulentos ($H$, $LE$, $FC$), perfis verticais de vento e tem
 ## Fonte e Citação dos Dados
 * **Sítio:** BR-Sa1 (Santarem-Km67-Primary Forest) — Rede LBA / AmeriFlux
 * **Produto:** AmeriFlux BASE (Versão 6-5)
-* **Citação oficial:** Natalia Restrepo-Coupe, Scott Saleska (2025), *AmeriFlux BASE BR-Sa1 Santarem-Km67-Primary Forest*, Ver. 6-5, AmeriFlux AMP, (Dataset). https://doi.org/10.17190/AMF/1245994
+* **Citação oficial dos dados:** Natalia Restrepo-Coupe, Scott Saleska (2025), *AmeriFlux BASE BR-Sa1 Santarem-Km67-Primary Forest*, Ver. 6-5, AmeriFlux AMP, (Dataset). https://doi.org/10.17190/AMF/1245994
+* **Referência das alturas de instrumentação:** Tóta, J., D. R. Fitzjarrald, R. M. Staebler, R. K. Sakai, O. M. M. Moraes, O. C. Acevedo, S. C. Wofsy, and A. Manzi (2008), *Amazon rain forest subcanopy flow and the carbon budget: Santarém LBA-ECO site*, J. Geophys. Res., 113, G00B02, doi:10.1029/2007JG000597.
 
 ---
 
@@ -48,7 +49,7 @@ Série temporal limpa que alimenta todos os cálculos e gráficos dos exercício
 #### B) Variáveis Físicas (22 colunas)
 > **Nota sobre a nomenclatura AmeriFlux:** os sufixos `_H_V_R` indicam posição **Horizontal**, **Vertical** (quanto maior o número, mais próximo do solo) e **Replicação** do sensor na torre.
 
-**Fluxos Turbulentos e Auxiliares (*Eddy Covariance* a 57,6 m e radiação/pressão)**
+**Fluxos Turbulentos e Auxiliares (*Eddy Covariance* a 57,8 m / 57,6 m no AmeriFlux MH e radiação/pressão)**
 | Variável | Unidade | Significado Físico |
 | :--- | :---: | :--- |
 | `H` | $\text{W m}^{-2}$ | Fluxo de calor sensível (positivo: superfície aquece o ar; negativo: ar cede calor à superfície). |
@@ -59,23 +60,23 @@ Série temporal limpa que alimenta todos os cálculos e gráficos dos exercício
 | `NETRAD` | $\text{W m}^{-2}$ | Saldo de radiação ($R_n$) disponível na superfície. |
 | `PPFD_IN` | $\mu\text{mol m}^{-2}\text{ s}^{-1}$ | Radiação fotossinteticamente ativa incidente (usada para validar o ciclo solar local). |
 
-**Perfil Vertical de Velocidade do Vento (`WS`, $\text{m s}^{-1}$)**
-* `WS_1_1_1` (**62,24 m**) — Anemômetro de copo (topo da torre)
-* `WS_1_2_1` (**57,60 m**) — Anemômetro sônico 3D (`CSAT-3`, nível do *Eddy Covariance*)
-* `WS_1_3_1` (**53,05 m**) — Anemômetro de copo (logo acima do dossel)
-* `WS_1_4_1` (**39,00 m**) — Anemômetro de copo (topo do dossel)
-* `WS_1_5_1` (**28,00 m**) — Anemômetro de copo (interior do dossel)
+**Perfil Vertical de Velocidade do Vento (`WS`, $\text{m s}^{-1}$) — Fonte: Tóta et al. (2008), Tabela 1**
+* `WS_1_1_1` (**64,1 m**) — Anemômetro de copo (topo da torre)
+* `WS_1_2_1` (**57,8 m**) — Anemômetro sônico 3D (`CSAT-3`, nível do *Eddy Covariance*; registrado como `57,6 m` no AmeriFlux MH)
+* `WS_1_3_1` (**52,0 m**) — Anemômetro de copo (logo acima do dossel)
+* `WS_1_4_1` (**38,2 m**) — Anemômetro de copo (topo do dossel)
+* `WS_1_5_1` (**30,7 m**) — Anemômetro de copo (interior do dossel)
 
-**Perfil Vertical de Temperatura do Ar (`TA`, °C)**
-* `TA_1_1_1` (**62,24 m**) — Topo da torre *(sensor com suspeita de viés de calibração, avaliado no Ex. 5)*
-* `TA_1_2_3` (**57,60 m**) — Nível do sônico
-* `TA_1_2_2` (**53,05 m**) — Acima do dossel
-* `TA_1_3_1` (**39,00 m**) — Topo do dossel
-* `TA_1_4_1` (**28,00 m**) — Interior superior do dossel
-* `TA_1_5_1` (**18,00 m**) — Interior médio do dossel
-* `TA_1_6_1` (**10,00 m**) — Sub-bosque
-* `TA_1_7_1` (**3,00 m**) — Próximo ao solo
-* `TA_1_8_1` (**0,60 m**) — Rente ao solo
+**Perfil Vertical de Temperatura do Ar (`TA`, °C) — Fonte: Tóta et al. (2008), Tabela 1**
+* `TA_1_1_1` (**61,9 m**) — Termopar aspirado *(sensor com suspeita de viés de calibração, avaliado no Ex. 5)*
+* `TA_1_2_3` (**57,6 m**) — Nível do sônico *(pareado com `RH_1_2_3` no AmeriFlux MH)*
+* `TA_1_2_2` (**49,8 m**) — Termopar aspirado (acima do dossel)
+* `TA_1_3_1` (**39,1 m**) — Termopar aspirado (topo do dossel)
+* `TA_1_4_1` (**28,4 m**) — Termopar aspirado (interior superior do dossel)
+* `TA_1_5_1` (**18,3 m**) — Termopar aspirado (interior médio do dossel)
+* `TA_1_6_1` (**10,1 m**) — Termopar aspirado (sub-bosque)
+* `TA_1_7_1` (**2,8 m**) — Termopar aspirado (próximo ao solo)
+* `TA_1_8_1` (**0,6 m**) — Termopar aspirado (rente ao solo)
 
 ---
 
